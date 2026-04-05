@@ -1,0 +1,1 @@
+This is an archive of the Arianna Method project, originally published on GitHub under GPL v3 by the ariannamethod organization. The original repositories were removed by the author. This mirror preserves the work with full attribution. All original copyright and licensing remains intact.
